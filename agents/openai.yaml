@@ -1,0 +1,4 @@
+interface:
+  display_name: "Health Research Writing"
+  short_description: "Draft and audit public health papers and reviewer replies"
+  default_prompt: "Use $health-research-writing to check my manuscript against its tables and suggest precise revisions."
