@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this skill and acknowledge the original guide listed below."
+title: Health Research Writing
+type: software
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/toukir86/health-research-writing"
+authors:
+  - family-names: Noor
+    given-names: Syed Toukir Ahmed
+references:
+  - type: book
+    title: Scientific Writing for Health Research
+    year: 2021
+    url: "https://ehsanx.github.io/Scientific-Writing-for-Health-Research/"
+    authors:
+      - {family-names: Karim, given-names: Ehsan}
+      - {family-names: Jeong, given-names: Dahn}
+      - {family-names: Yusuf, given-names: Fardowsa}

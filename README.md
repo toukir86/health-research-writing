@@ -1,3 +1,5 @@
+![Health Research Writing](assets/banner.svg)
+
 # Health Research Writing
 
 **A writing skill for Claude Code and Codex** · [12 practical lessons](references/workshop.md) · [Skill instructions](SKILL.md)
@@ -10,7 +12,19 @@ Adapted from [Scientific Writing for Health Research](https://ehsanx.github.io/S
 
 The skill condenses all twelve chapters. Follow the workshop links for the full examples, videos and references. Third-party media are not bundled. When sharing or adapting, retain attribution, link to the license and identify changes.
 
-## Install
+## Quick start
+
+[Download the upload-ready ZIP](https://raw.githubusercontent.com/toukir86/health-research-writing/v1.0.0/dist/health-research-writing.zip) · [Editing examples](examples.md) · [Citation](CITATION.cff) · [Contribute](CONTRIBUTING.md)
+
+Upload the ZIP to Claude where custom skills are enabled. For Claude Code and Codex together, run this from the project root with Node.js installed.
+
+```sh
+npx skills add toukir86/health-research-writing -a claude-code codex
+```
+
+![Demonstration of editing a fictional survey result](assets/demo.gif)
+
+## Install with Git
 
 Run the command for your tool from the project root. Git is required for cloning. The skill itself uses Markdown and needs no API key or additional packages.
 
@@ -26,7 +40,7 @@ git clone https://github.com/toukir86/health-research-writing.git .claude/skills
 git clone https://github.com/toukir86/health-research-writing.git .agents/skills/health-research-writing
 ```
 
-Alternatively, [download the source ZIP](https://github.com/toukir86/health-research-writing/archive/refs/heads/main.zip), extract it and rename the folder to `health-research-writing` under the corresponding skills directory. SKILL.md should sit directly inside that folder. Start a fresh session in the project.
+Alternatively, [download the full repository ZIP](https://github.com/toukir86/health-research-writing/archive/refs/heads/main.zip), extract it and rename the folder to `health-research-writing` under the corresponding skills directory. SKILL.md should sit directly inside that folder. Start a fresh session in the project.
 
 ## Try it with fictional data
 
