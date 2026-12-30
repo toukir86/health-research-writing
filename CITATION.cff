@@ -3,6 +3,8 @@ message: "Please cite this skill and acknowledge the original guide listed below
 title: Health Research Writing
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.25778580"
+date-released: 2026-12-30
 license: CC-BY-4.0
 repository-code: "https://github.com/toukir86/health-research-writing"
 authors:
