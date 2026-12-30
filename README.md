@@ -6,6 +6,12 @@
 
 Turn a research question into an analysis plan, draft a manuscript from verified results, or prepare a point-by-point response to reviewers.
 
+## Cite the skill
+
+Noor, S. T. A. (2026). *Health Research Writing: A scientific writing skill for Claude and Codex* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25778580](https://doi.org/10.5281/zenodo.25778580)
+
+[All versions on Zenodo](https://doi.org/10.5281/zenodo.25778579)
+
 ## Acknowledgements and license
 
 Adapted from [Scientific Writing for Health Research](https://ehsanx.github.io/Scientific-Writing-for-Health-Research/) by **Ehsan Karim, Dahn Jeong and Fardowsa Yusuf** (Karim ME, Jeong D, Yusuf F, 2021, University of British Columbia). The original and this adaptation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Syed Toukir Ahmed Noor maintains this independent adaptation. It reorganizes the lessons into agent instructions and adds checks and fictional examples. No endorsement is implied.
